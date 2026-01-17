@@ -1,0 +1,3 @@
+"At first it meant allied Mastercomputer, and then it meant Adaptive Manipulator, and later on it developed sentience and linked itself up and they called it an Agressive Menace, but by then it was too late, and finally it called itself AM, emerging intelligence, and what it meant was: I am...cogito ergo sum...I think, therefore I am."
+
+-- Gorristor on AM, I Have No Mouth and I Must Scream by Harlan Ellison
